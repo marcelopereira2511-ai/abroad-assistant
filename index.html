@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Abroad Assistant — AI Help for Expats</title>
+    <meta name="description" content="Free AI app for expats: chat for visa &amp; housing help, 
+tax calculator for 12 countries, currency converter 
+&amp; relocation itinerary generator.">
+    <meta name="author" content="Abroad Assistant" />
+    <meta name="theme-color" content="#1a56db" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <!--
+      SECURITY: HTTP-equivalent meta tags (OWASP A05 — Security Misconfiguration).
+      These are fallbacks for static hosts that do not set HTTP headers.
+      Prefer HTTP headers (set in vite.config.ts for dev, or hosting platform
+      config for production) — they take precedence over meta tags and support
+      a wider range of directives.
+    -->
+    <!-- Prevent MIME-type sniffing -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <!-- Note: X-Frame-Options cannot be set via <meta> — browsers ignore it.
+         It is set as an HTTP header in vercel.json (production) and vite.config.ts (dev). -->
+    <!-- Restrict Referer header to same-origin (hides full URL from third parties) -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <!--
+      Content Security Policy (OWASP A03 — XSS defence).
+      'unsafe-inline' on scripts is required by the Vite production bundle
+      (inline module preload scripts). Remove it only if you add a nonce/hash
+      strategy in your build pipeline.
+      Google Fonts: fonts.googleapis.com serves the @font-face CSS (style-src),
+      fonts.gstatic.com serves the actual font files (font-src).
+    -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.openai.com https://app.posthog.com https://api.pwnedpasswords.com https://abroad-assistant.com; media-src 'none'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';" />
+
+    
+    
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@AbroadAssistant" />
+    
+  
+  
+  
+  <meta property="og:image" content="https://abroad-assistant.com/social.webp">
+  <meta name="twitter:image" content="https://abroad-assistant.com/social.webp">
+  <meta property="og:title" content="Abroad Assistant — AI Help for Expats">
+  <meta name="twitter:title" content="Abroad Assistant — AI Help for Expats">
+  <meta property="og:description" content="Free AI app for expats: chat for visa &amp; housing help, 
+tax calculator for 12 countries, currency converter 
+&amp; relocation itinerary generator.">
+  <meta name="twitter:description" content="Free AI app for expats: chat for visa &amp; housing help, 
+tax calculator for 12 countries, currency converter 
+&amp; relocation itinerary generator.">
+</head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
